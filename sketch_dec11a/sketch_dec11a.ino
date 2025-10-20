@@ -7,7 +7,7 @@
 #define WIFI_PASSWORD "123456789a"
 #define API_KEY "AIzaSyB2ptEHahA0z76PDvUfqdxcTKxLue2ZfIY"
 #define DATABASE_URL "https://fir-basic-e2df0-default-rtdb.firebaseio.com/" 
-#define USER_EMAIL "ahmedelbnna38@gmail.com"
+#define USER_EMAIL "************@gmail.com"
 #define USER_PASSWORD "Ahmed@133"
 
 // Define Firebase Data object
